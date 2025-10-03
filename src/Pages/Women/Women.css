@@ -1,0 +1,182 @@
+/* .women-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 40px;
+  background-color: #fdfdfd;
+}
+
+.women-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.women-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
+
+.product-info {
+  padding: 16px;
+  text-align: center;
+}
+
+.product-info h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #222;
+}
+
+.product-info p {
+  margin: 6px 0;
+  color: #555;
+}
+
+.mrp {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 14px;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-around;
+  padding: 16px;
+}
+
+.buy-btn,
+.cart-btn {
+  padding: 8px 14px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.buy-btn {
+  background-color: #2b8eff;
+  color: white;
+}
+
+.buy-btn:hover {
+  background-color: #1a6edb;
+}
+
+.cart-btn {
+  background-color: #ff4081;
+  color: white;
+}
+
+.cart-btn:hover {
+  background-color: #e73370;
+} */
+
+.women-page {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+}
+
+.women-page h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.shoes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.shoe-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shoe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.shoe-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.shoe-card h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 10px 0 5px;
+}
+
+.shoe-card p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.shoe-card .price {
+  font-weight: bold;
+  color: #000;
+}
+
+.shoe-card .original-price {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 0.9rem;
+  margin-left: 8px;
+}
+
+.shoe-card .discount {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.shoe-card .rating {
+  font-size: 0.95rem;
+  color: #ff9529;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.buy-btn, .cart-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.buy-btn {
+  background-color: #1e90ff;
+  color: white;
+}
+
+.cart-btn {
+  background-color: #28a745;
+  color: white;
+}

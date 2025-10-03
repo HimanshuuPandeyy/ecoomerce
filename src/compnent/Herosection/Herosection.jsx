@@ -4,7 +4,7 @@ import "./Herosection.css"
 
 const Herosection = () => {
     return(
-        <div class="sale">
+        <div className="sale">
             <img src={Heroimg}/>
         </div>
     )

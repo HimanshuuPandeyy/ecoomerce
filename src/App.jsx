@@ -1,46 +1,52 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import './App.css'
-
-// import Contact from './Pages/Contact/Contact.jsx'
-import Navbar from './compnent/Navbar/Navbar.jsx'
-import Footer from './compnent/Footer/Footer.jsx'
-import Home from './Pages/Home/Home.jsx'
-import Category from './compnent/Category/category.jsx'
-import Men from './Pages/Men/Men.jsx'
-// import Sneakers from './Pages/Sneakers/Sneakers.jsx'
-// import Running from './Pages/Running/Running.jsx'
-// import Casual from './Pages/Casual/Casual.jsx'
-// import Boots from './Pages/Boots/Boots.jsx'
-// import Heels from './Pages/Womenheels/Heels.jsx'
-// import Womenboots from './Pages/Womenboots/Womenboots.jsx'
-// import Womenrunning from './Pages/Womenrunning/Womenrunning.jsx'
-// import Flats from './Pages/Flats/Flats.jsx'
+import React,{lazy,Suspense, useState} from 'react'
+import { ToastContainer } from 'react-toastify'
+import { CartProvider } from './Cartcontext/Cartcontext.jsx'
+import 'react-toastify/dist/ReactToastify.css'
+const Home = lazy(() => import('./Pages/Home/Home.jsx'))
+const Navbar = lazy(() => import('./compnent/Navbar/Navbar.jsx'))
+const Footer = lazy(() => import('./compnent/Footer/Footer.jsx'))
+const Contact = lazy(() => import('./Pages/Contact/Contact.jsx'))
+const Menn = lazy(() => import('./Pages/Menn/Menn.jsx'))
+const Women = lazy(() => import('./Pages/Women/Women.jsx'))
+const Kids = lazy(() => import('./Pages/Kids/Kids.jsx'))
+const Category = lazy(() => import('./compnent/Category/category.jsx'))
+const CategoryPage = lazy(() => import('./Pages/CategoryPage/CategoryPage.jsx'))
+const Cartpage = lazy(() => import('./Pages/Cartpage/Cartpage.jsx'))
+const Checkout = lazy(() => import('./Pages/Checkout/Checkout.jsx'))
 
 function App() {
-
   return (
     <>
+    <CartProvider>
     <BrowserRouter>
     <Navbar/>
+        <Suspense fallback={<div>Loading...</div>}>
     <Routes>
     <Route path='/' element={<Home/>}/>
-    
-    <Route path='/allItem/:category' element={<Men/>}/>
-    {/*<Route path='/contact' element={<Contact/>}/>
-    <Route path='/sneakers' element={<Sneakers/>}/>
-    <Route path='/running' element={<Running/>}/>
-    <Route path='/casual' element={<Casual/>}/>
-    <Route path='/boot' element={<Boots/>}/>
-    <Route path='/heel' element={<Heels/>}/>
-    <Route path='/boots' element={<Womenboots/>}/>
-    <Route path='/wrunning' element={<Womenrunning/>}/>
-    <Route path='/flats' element={<Flats/>}/> */}
-
+    <Route path='/category' element={<Category/>}/>
+    <Route path='/:gender/:type' element={<CategoryPage/>}/> 
+    <Route path='/contact' element={<Contact/>}/>
+    <Route path='/women' element={<Women/>}/>
+    <Route path='/men' element={<Menn/>}/>
+    <Route path='/kids' element={<Kids/>}/>
+    <Route path='/cartpage' element={<Cartpage/>}/>
+    <Route path='/checkout' element={<Checkout />}/>
     </Routes>
+    </Suspense>
     <Footer/>
     </BrowserRouter>
+          <ToastContainer 
+        position="top-right"
+        autoClose={2000}
+        hideProgressBar={false}
+        newestOnTop={false}
+        closeOnClick
+        pauseOnHover
+      />
+    </CartProvider>
     </>
   )
 }
-
-export default App
+export default App;

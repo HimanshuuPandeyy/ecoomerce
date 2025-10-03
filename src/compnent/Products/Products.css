@@ -83,10 +83,11 @@
     width: 100px;
     height: 40px;
     padding: 10px 5px;
-    background-color: darkred;
+    background-color: #ff4081; 
     outline: none;
     color: white;
     border-radius: 50px;
+    cursor: pointer;
 }
 
 @media (max-width:500px){

@@ -6,7 +6,6 @@ import Kidsblock from "../../assets/images/Kidsblock.jpg"
 
 
 const Category = () => {
-
     const categorysData = [
   {
     category: "Men",
@@ -29,7 +28,7 @@ const Category = () => {
   return (
     <div className="category-container">
       {categorysData.map((cat, index) => (
-        <Link to={`/allItem/${cat.path}`} key={index} className="category-link">
+        <Link to={`/${cat.path}`} key={index} className="category-link">
           <div className="category-card">
             <img src={cat.image} alt={cat.category} className="category-image" />
             <h2 >{cat.category}</h2>

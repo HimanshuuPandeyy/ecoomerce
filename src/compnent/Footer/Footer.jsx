@@ -49,7 +49,7 @@ const Footer = () => {
             </div>
 
             <div className="footer-bottom">
-                <p>© 2025 DELIO. All rights reserved.</p>
+                <p>© 2025 KIXIFY. All rights reserved.</p>
             </div>
         </footer>
     )
