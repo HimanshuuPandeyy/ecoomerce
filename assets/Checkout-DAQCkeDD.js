@@ -1,4 +1,4 @@
-import{u as h,r as i,j as e}from"./index-iY1v4kkf.js";const m=()=>{const{cart:s,clearcart:n}=h(),[t,o]=i.useState({name:"",address:"",paymentMethod:"COD"}),r=s.reduce((a,l)=>a+l.price*l.quantity,0),c=a=>{o({...t,[a.target.name]:a.target.value})},d=()=>{if(!t.name||!t.address){alert("Please fill all details before placing order!");return}alert(`Order placed successfully!
+import{u as h,r as i,j as e}from"./index-BbxxQIm2.js";const m=()=>{const{cart:s,clearcart:n}=h(),[t,o]=i.useState({name:"",address:"",paymentMethod:"COD"}),r=s.reduce((a,l)=>a+l.price*l.quantity,0),c=a=>{o({...t,[a.target.name]:a.target.value})},d=()=>{if(!t.name||!t.address){alert("Please fill all details before placing order!");return}alert(`Order placed successfully!
 
 Name: ${t.name}
 Address: ${t.address}
